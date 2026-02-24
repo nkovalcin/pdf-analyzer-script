@@ -2,6 +2,18 @@
 
 Batch PDF analysis using the Claude API with native PDF support. Reads PDF files, sends them directly to Claude (no text extraction libraries needed), and saves structured Markdown summaries.
 
+## Table of Contents
+
+- [How It Works](#how-it-works)
+- [Requirements](#requirements)
+- [Usage](#usage)
+- [Arguments](#arguments)
+- [Supported Models](#supported-models)
+- [Limits](#limits)
+- [Example Output](#example-output)
+- [Customization](#customization)
+- [License](#license)
+
 ## How It Works
 
 1. Reads PDF files from an input folder
@@ -17,7 +29,7 @@ No `PyPDF2`, no `pdfplumber`, no text extraction step. Claude processes the raw 
 - Anthropic API key ([console.anthropic.com](https://console.anthropic.com/))
 
 ```bash
-pip install anthropic
+pip install -r requirements.txt
 ```
 
 ## Usage
@@ -93,11 +105,6 @@ Output: analyzed/
 ==================================================
 Done. Processed 3/3 files.
 Total output: 31,200 characters
-
-Output files in analyzed/:
-  quarterly-report.pdf -> quarterly-report.md
-  api-spec.pdf -> api-spec.md
-  research-paper.pdf -> research-paper.md
 ```
 
 ## Customization
